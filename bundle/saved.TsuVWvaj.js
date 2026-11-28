@@ -1,0 +1,1 @@
+var e=`kt.studio-data.chartTemplates`;function t(){try{let t=localStorage.getItem(e),n=t?JSON.parse(t):[];return Array.isArray(n)?n:[]}catch{return[]}}function n(n){let r=t().filter(e=>e.id!==n.id);r.unshift(n);try{localStorage.setItem(e,JSON.stringify(r.slice(0,50)))}catch{}}export{n,t};

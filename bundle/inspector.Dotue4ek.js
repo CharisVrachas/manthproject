@@ -1,0 +1,1 @@
+var e={mount(e,t){e.append(t.kit.group(t.t(`studio.quote.variant`),t.kit.segmented({value:t.block.props.variant??`block`,options:[{value:`block`,label:t.t(`studio.quote.block`)},{value:`pull`,label:t.t(`studio.quote.pull`)}],onChange:e=>t.setProps({variant:e})})))}};export{e as default};

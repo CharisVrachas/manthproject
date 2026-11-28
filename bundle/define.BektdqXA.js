@@ -1,0 +1,1 @@
+var e=new Map;function t(t){e.set(t.type,t)}export{t as n,e as t};

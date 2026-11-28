@@ -1,0 +1,1 @@
+var e={mount(e,t){e.append(t.kit.group(t.t(`studio.divider.variant`),t.kit.segmented({value:t.block.props.variant??`line`,options:[{value:`line`,label:t.t(`studio.divider.line`)},{value:`dots`,label:`* * *`},{value:`space`,label:t.t(`studio.divider.space`)}],onChange:e=>t.setProps({variant:e})})))}};export{e as default};

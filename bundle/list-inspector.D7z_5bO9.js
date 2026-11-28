@@ -1,0 +1,1 @@
+var e={mount(e,t){e.append(t.kit.group(t.t(`studio.list.settings`),t.kit.field(t.t(`studio.list.start`),t.kit.numberInput({value:t.block.props.start??1,min:1,step:1,onChange:e=>t.setProps({start:Math.max(1,Math.round(e??1))})}))))}};export{e as default};

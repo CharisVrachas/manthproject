@@ -1,0 +1,1 @@
+var e={mount(e,t){e.append(t.kit.group(t.t(`studio.block.expandable`),t.kit.toggle({checked:!!t.block.props.open,label:t.t(`studio.expandable.open`),onChange:e=>t.setProps({open:e})})))}};export{e as default};

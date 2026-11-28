@@ -1,0 +1,1 @@
+var e={mount(e,t){e.append(t.kit.group(t.t(`studio.heading.level`),t.kit.segmented({value:String(t.block.props.level??2),ariaLabel:t.t(`studio.heading.level`),options:[{value:`2`,label:`H2`},{value:`3`,label:`H3`},{value:`4`,label:`H4`}],onChange:e=>t.setProps({level:Number(e)})})))}};export{e as default};

@@ -1,0 +1,1 @@
+import{t as e}from"./items-editor.CWz6lL1C.js";var t={mount(t,n){let r=n.block.type===`numbered-list`;t.append(e(n,{listTag:r?`ol`:`ul`,listClass:`kt-b kt-b--${n.block.type} kt-list`,itemTag:`li`,fields:[{prefix:`item`,placeholder:n.t(`studio.placeholder.item`)}],addLabel:n.t(`studio.action.addItem`),removeBlockWhenEmpty:!0}))}};export{t as default};

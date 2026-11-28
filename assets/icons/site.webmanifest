@@ -1,6 +1,9 @@
 {
-  "name": "Name Surname",
-  "short_name": "NS",
+  "name": "Athletic Performance Systems",
+  "short_name": "APS",
+  "description": "Science. Education. Technology.",
+  "lang": "en",
+  "start_url": "../../",
   "icons": [
     {
       "src": "icona.svg",

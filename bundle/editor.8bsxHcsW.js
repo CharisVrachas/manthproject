@@ -1,0 +1,1 @@
+var e={mount(e,t){let n=t.block.props.variant??`line`;e.append(t.kit.h(`hr`,{class:`kt-b kt-b--divider kt-divider kt-divider--${n}`,tabindex:`0`,"aria-label":t.t(`studio.block.divider`)}))}};export{e as default};

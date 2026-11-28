@@ -1,0 +1,1 @@
+import{t as e}from"./shared-editor.Ba9q_ww5.js";var t={mount(t,n){let{kit:r}=n;t.append(r.group(n.t(`studio.block.image-compare`),r.field(n.t(`studio.media.startPosition`),r.numberInput({value:n.block.props.start??50,min:5,max:95,step:1,onChange:e=>n.setProps({start:Math.min(95,Math.max(5,e??50))})}))),e(n,`alt.before`),e(n,`alt.after`))}};export{t as default};

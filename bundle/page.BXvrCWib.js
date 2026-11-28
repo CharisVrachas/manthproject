@@ -1,0 +1,1 @@
+import{u as e}from"./preload-helper.Bv7d-Z4m.js";import{i as t,r as n}from"./i18n.gbR494ON.js";function r(r){let i=e(r),a=((e,t)=>n(e,r,t?{...i,...t}:i));return a.locale=r,a.optional=(e,n,a)=>t(e,n,r,a?{...i,...a}:i),a}export{r as t};

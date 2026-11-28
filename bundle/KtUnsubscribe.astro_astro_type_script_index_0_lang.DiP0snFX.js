@@ -1,0 +1,1 @@
+import{r as e}from"./repo.B0TmVcQf.js";var t=document.querySelector(`[data-kt-unsubscribe]`),n=JSON.parse(t?.dataset.ktUnsubscribe??`{}`),r=new URLSearchParams(location.search).get(`token`)?.trim()??``;t&&r&&(t.textContent=n.working,e().unsubscribe(r).then(e=>t.textContent=e?n.success:n.invalid).catch(()=>t.textContent=n.failed));

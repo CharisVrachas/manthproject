@@ -1,0 +1,1 @@
+var e={mount(e,t){let{kit:n}=t,r=n.h(`div`,{class:`kt-exp__body st-children`});return e.append(n.h(`div`,{class:`kt-b kt-b--expandable kt-exp is-studio`},n.richText({tag:`div`,className:`kt-exp__summary`,value:t.text(`title`),placeholder:t.t(`studio.placeholder.expandable`),onInput:e=>t.setText(`title`,e)}),r)),t.mountChildren(r)}};export{e as default};

@@ -1,0 +1,1 @@
+var e=new Map,t=new EventTarget;function n(t){return e.get(t)??{nodes:[],edge:null}}function r(n,r){e.set(n,r),t.dispatchEvent(new CustomEvent(`change`,{detail:n}))}function i(e,n,r){t.addEventListener(`change`,t=>{t.detail===e&&n()},{signal:r})}new EventTarget;export{i as n,r,n as t};
